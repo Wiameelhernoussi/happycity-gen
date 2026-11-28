@@ -1,0 +1,14 @@
+element,valeur,etat,commentaire
+points_residentiels,129,présent — confiance faible,"2 par tag OSM explicite, 127 inférés (building=yes dans un landuse=residential de ~8,8 km²) ; usage réel non vérifié ; pas de population"
+batiments_non_residentiels_ou_indetermines,10,info,classés obstacles ; peuvent contenir des logements non étiquetés
+entrees_parc_osm_etiquetees,2,présent,"2 dans le carré, 0 dans la marge de 500 m ; les parcs sans entrée étiquetée ne sont pas desservis dans le calcul principal"
+portes_barrier_gate_pres_des_parcs,0,incertain,porte peut être fermée / privée
+entrees_inferees_croisement_chemin_contour,13,inféré,utilisées seulement en variante de sensibilité
+parcelles_candidates,15,hypothétique,"9 zones libres > 4000 m² rejetées (îlots non cartographiés, bâti OSM incomplet) ; aucun cadastre ; propriété, constructibilité et disponibilité inconnues ; à valider sur le terrain/auprès de la commune"
+reseau_pieton_noeuds,958,présent,"1384 arêtes, 58.6 km, longueurs en m, 9 composantes connexes (rues non reliées → des origines peuvent être coupées)"
+origines_raccord_gt_50m_au_reseau,16,contrôle,"raccord médian 23.5 m ; max 95.3 m (bâti intérieur d'îlot, ruelles non cartographiées)"
+origines_sans_entree_atteignable,0,contrôle,"dans la composante du réseau, aucune entrée trouvée"
+donnees_population,0,MANQUANT,"A400 = proportion d'origines résidentielles, pas de population"
+acces_parcs_tag_access,5,incertain,parcs sans tag access supposés publics ; horaires/clôtures inconnus
+trottoirs_passages_pietons,0,NON EVALUE,"le graphe 'walk' contient des voies piétonnes mais pas la qualité/continuité réelle (obstacles, escaliers, passages)"
+donnees_synthetiques,0,aucune,toutes les données proviennent d'OSM

@@ -1,0 +1,24 @@
+{
+  "zone": "Marrakech - Gueliz / Park Harti",
+  "centre_lat_lon": [
+    31.6298,
+    -8.0102
+  ],
+  "crs_metrique": "EPSG:32629",
+  "fenetre_bounds_utm": [
+    593550.0,
+    3499510.0,
+    594190.0,
+    3500150.0
+  ],
+  "taille_m": 640,
+  "resolution_m_par_pixel": 5,
+  "pixels": [
+    128,
+    128
+  ],
+  "marge_reseau_m": 500,
+  "extraction_osm_utc": "2026-11-28T15:27:52.887604+00:00",
+  "source": "OpenStreetMap via OSMnx 2.2.0",
+  "licence": "ODbL - (c) contributeurs OpenStreetMap"
+}
