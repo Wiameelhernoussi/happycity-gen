@@ -1,0 +1,25 @@
+{
+  "A400": 0.6201550387596899,
+  "numerateur": 80,
+  "denominateur": 129,
+  "seuil_m": 400.0,
+  "definition_entrees": "entrance=* ou barrier=entrance à <=15 m du contour d'un parc accessible (inclut hors carré)",
+  "variantes_sensibilite": {
+    "+ portes (barrier=gate)": {
+      "num": 80,
+      "den": 129,
+      "A400": 0.6201550387596899
+    },
+    "+ croisements inférés": {
+      "num": 114,
+      "den": 129,
+      "A400": 0.8837209302325582
+    },
+    "toutes": {
+      "num": 114,
+      "den": 129,
+      "A400": 0.8837209302325582
+    }
+  },
+  "trajet_exemple_m": 299.4373955197379
+}
